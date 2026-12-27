@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumen & Oak — Thoughtful Home Goods</title>
+  <meta name="description" content="Lumen & Oak: handcrafted lighting, ceramics, textiles and decor for a calmer home." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Announcement bar -->
+  <div class="announce">
+    <p>Year-end sale: <strong>extra 15% off</strong> with code <code>LUMEN15</code> · Free shipping over ₹2,999 · Ends in <span id="countdown">--:--:--</span></p>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+      <a href="#top" class="logo">Lumen<span>&amp;</span>Oak</a>
+      <nav class="nav" id="nav">
+        <a href="#shop" data-cat="all">Shop</a>
+        <a href="#shop" data-cat="Lighting">Lighting</a>
+        <a href="#shop" data-cat="Ceramics">Ceramics</a>
+        <a href="#shop" data-cat="Textiles">Textiles</a>
+        <a href="#story">Our Story</a>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+        <button class="icon-btn" id="wishBtn" aria-label="Wishlist">♡ <span class="badge" id="wishCount">0</span></button>
+        <button class="icon-btn" id="cartBtn" aria-label="Open cart">🛍 <span class="badge" id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="eyebrow">Winter Collection 2026</span>
+          <h1>Make home the <em>warmest</em> place you know.</h1>
+          <p>Small-batch lighting, ceramics and textiles from independent makers — designed to be lived with, not just looked at.</p>
+          <div class="hero__cta">
+            <a href="#shop" class="btn btn--primary">Shop the collection</a>
+            <a href="#story" class="btn btn--ghost">Meet the makers</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong>12k+</strong> happy homes</li>
+            <li><strong>4.9★</strong> average rating</li>
+            <li><strong>30-day</strong> easy returns</li>
+          </ul>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <div class="blob blob--1"></div>
+          <div class="blob blob--2"></div>
+          <div class="hero-card hero-card--a"><span>🏺</span><small>Stoneware Vase</small></div>
+          <div class="hero-card hero-card--b"><span>💡</span><small>Arc Floor Lamp</small></div>
+          <div class="hero-card hero-card--c"><span>🧶</span><small>Wool Throw</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Handcrafted</span><span>✦</span><span>Sustainably sourced</span><span>✦</span><span>Small batch</span><span>✦</span><span>Made to last</span><span>✦</span>
+        <span>Handcrafted</span><span>✦</span><span>Sustainably sourced</span><span>✦</span><span>Small batch</span><span>✦</span><span>Made to last</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <section class="container section">
+      <div class="section__head">
+        <h2>Shop by category</h2>
+        <p>Find the pieces that pull a room together.</p>
+      </div>
+      <div class="cats" id="cats"></div>
+    </section>
+
+    <!-- Shop -->
+    <section class="container section" id="shop">
+      <div class="section__head">
+        <h2>The collection</h2>
+        <p id="resultText">Showing all products</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips"></div>
+        <div class="toolbar__right">
+          <input type="search" id="search" placeholder="Search products…" aria-label="Search products" />
+          <select id="sort" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>No products match your search. Try something else.</p>
+    </section>
+
+    <!-- Feature strip -->
+    <section class="features">
+      <div class="container features__inner">
+        <div><span>🚚</span><h4>Free delivery</h4><p>On all orders over ₹2,999</p></div>
+        <div><span>♻️</span><h4>Eco packaging</h4><p>100% plastic-free shipping</p></div>
+        <div><span>🔒</span><h4>Secure checkout</h4><p>UPI, cards &amp; net banking</p></div>
+        <div><span>💬</span><h4>Real humans</h4><p>Support 7 days a week</p></div>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section class="container section story" id="story">
+      <div class="story__art" aria-hidden="true">
+        <div class="story__tile">🪵</div>
+        <div class="story__tile">🌿</div>
+        <div class="story__tile">🔥</div>
+      </div>
+      <div class="story__text">
+        <span class="eyebrow">Our story</span>
+        <h2>Slow design for a fast world.</h2>
+        <p>We started Lumen &amp; Oak in a tiny studio with a simple idea: the objects you touch every day should be beautiful, honest and built to last. We partner directly with over 40 independent makers, pay them fairly, and ship only what we'd keep in our own homes.</p>
+        <a href="#shop" class="btn btn--primary">Explore the pieces</a>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="container section">
+      <div class="section__head"><h2>Loved by our customers</h2></div>
+      <div class="reviews">
+        <blockquote><p>“The Arc lamp completely changed my living room. Gorgeous build quality.”</p><cite>— Ananya, Mumbai</cite></blockquote>
+        <blockquote><p>“Packaging was beautiful and the ceramics arrived without a single chip.”</p><cite>— Rohan, Bengaluru</cite></blockquote>
+        <blockquote><p>“Soft, heavy and cosy — the wool throw is my winter essential.”</p><cite>— Meera, Delhi</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container newsletter__inner">
+        <div>
+          <h2>Get 10% off your first order</h2>
+          <p>Join the list for new drops, maker stories and member-only offers.</p>
+        </div>
+        <form id="newsForm" class="newsletter__form">
+          <input type="email" id="newsEmail" placeholder="you@email.com" required aria-label="Email address" />
+          <button class="btn btn--light" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#top" class="logo">Lumen<span>&amp;</span>Oak</a>
+        <p>Thoughtful home goods, made slowly.</p>
+      </div>
+      <div><h5>Shop</h5><a href="#shop">All products</a><a href="#shop">New arrivals</a><a href="#shop">Best sellers</a></div>
+      <div><h5>Help</h5><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Contact</a></div>
+      <div><h5>Follow</h5><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">YouTube</a></div>
+    </div>
+    <p class="footer__copy">© 2026 Lumen &amp; Oak. Demo store — no real orders are placed.</p>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer__head">
+      <h3>Your cart</h3>
+      <button class="icon-btn" id="closeCart" aria-label="Close cart">✕</button>
+    </div>
+    <div class="drawer__progress">
+      <p id="shipMsg"></p>
+      <div class="bar"><span id="shipBar"></span></div>
+    </div>
+    <div class="drawer__items" id="cartItems"></div>
+    <div class="drawer__foot">
+      <div class="promo">
+        <input type="text" id="promo" placeholder="Promo code" aria-label="Promo code" />
+        <button class="btn btn--small" id="applyPromo">Apply</button>
+      </div>
+      <div class="row"><span>Subtotal</span><span id="subtotal">₹0</span></div>
+      <div class="row" id="discountRow" hidden><span>Discount (15%)</span><span id="discount">−₹0</span></div>
+      <div class="row total"><span>Total</span><span id="total">₹0</span></div>
+      <button class="btn btn--primary btn--block" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Quick view modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__box" role="dialog" aria-modal="true">
+      <button class="icon-btn modal__close" id="closeModal" aria-label="Close">✕</button>
+      <div class="modal__art" id="modalArt"></div>
+      <div class="modal__info">
+        <span class="tag" id="modalCat"></span>
+        <h3 id="modalName"></h3>
+        <div class="stars" id="modalStars"></div>
+        <p id="modalDesc"></p>
+        <div class="price" id="modalPrice"></div>
+        <div class="qty">
+          <button id="qMinus" aria-label="Decrease">−</button>
+          <span id="qVal">1</span>
+          <button id="qPlus" aria-label="Increase">+</button>
+        </div>
+        <button class="btn btn--primary btn--block" id="modalAdd">Add to cart</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
